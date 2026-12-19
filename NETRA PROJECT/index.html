@@ -9,11 +9,11 @@
 <body>
     <header class="topbar">
         <div class="brand">
-           <div class="brand-logo">N</div>
-           <div>
-              <h1>NETRA</h1>
-               <p>ROBOT MISSION CONTROL</p>
-           </div> 
+            <div class="brand-logo">N</div>
+            <div>
+                <h1>NETRA</h1>
+                <p>ROBOT MISSION CONTROL</p>
+            </div>
         </div>
         <nav>
             <a href="#dashboard">Dashboard</a>
@@ -28,6 +28,7 @@
         </div>
         <button id="dispatch-open" type="button">+ Dispatch Mission</button>
     </header>
+
     <main class="page">
         <section class="kpi-grid">
             <article class="kpi-card">
@@ -37,20 +38,21 @@
             </article>
             <article class="kpi-card">
                 <span>AVERAGE BATTERY</span>
-                <h2 id="Average-battery">74%</h2>
+                <h2 id="average-battery">74%</h2>
                 <p>Fleet battery level</p>
             </article>
-             <article class="kpi-card">
+            <article class="kpi-card">
                 <span>OPEN ALERTS</span>
                 <h2 id="open-alerts">1</h2>
-                <p>Requires Attention</p>
+                <p>Requires attention</p>
             </article>
             <article class="kpi-card">
                 <span>DISTANCE TODAY</span>
-                <h2 id="distance">13.6km</h2>
+                <h2 id="distance">13.6 km</h2>
                 <p>Total simulated distance</p>
             </article>
         </section>
+
         <section id="dashboard" class="section-heading">
             <div>
                 <h2>Fleet Overview</h2>
@@ -58,13 +60,14 @@
             </div>
             <span class="live-tag">⚪ LIVE MONITORING</span>
         </section>
+
         <section class="panel" id="fleet">
             <div class="panel-title">
                 <div>
                     <h2>Fleet Management</h2>
                     <p>Campus rover information</p>
                 </div>
-                <input type="search" id="rover-search" placeholder="Search rover or zone...">
+                <input type="search" id="rover-search" placeholder="Search rover or zone..." aria-label="Search rover or zone">
             </div>
             <div class="table-container">
                 <table>
@@ -87,6 +90,7 @@
             </p>
         </section>
     </main>
+
     <script src="script.js"></script>
 </body>
 </html>
